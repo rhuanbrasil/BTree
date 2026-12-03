@@ -5,7 +5,7 @@
 
 **Dupla:** Rhuan Brasil e Carlos Eduardo
 
-🎥 **Vídeo:** [link do vídeo no YouTube]
+🎥 **Vídeo:** https://youtu.be/98THDAM2kHI
 
 ---
 
